@@ -64,6 +64,69 @@
       "poster": "CL32_D2/review-01/reporter.png",
       "width": 1936,
       "height": 1358
+    },
+    {
+      "sample_id": "CL23_d4",
+      "href": "CL23_d4/review-01/",
+      "z_selection": {
+        "start": 1,
+        "end": 68,
+        "exclude": [],
+        "step": 1
+      },
+      "source_slice_count": 68,
+      "fps": 10.0,
+      "duration_seconds": 6.8,
+      "movie_count": 2,
+      "titles": [
+        "Reporter comparison",
+        "Antibody / MAP2 comparison"
+      ],
+      "poster": "CL23_d4/review-01/reporter.png",
+      "width": 1936,
+      "height": 1358
+    },
+    {
+      "sample_id": "CL23_e4",
+      "href": "CL23_e4/review-01/",
+      "z_selection": {
+        "start": 20,
+        "end": 96,
+        "exclude": [],
+        "step": 1
+      },
+      "source_slice_count": 77,
+      "fps": 10.0,
+      "duration_seconds": 7.7,
+      "movie_count": 2,
+      "titles": [
+        "Reporter comparison",
+        "Antibody / MAP2 comparison"
+      ],
+      "poster": "CL23_e4/review-01/reporter.png",
+      "width": 1936,
+      "height": 1356
+    },
+    {
+      "sample_id": "CL23_f4",
+      "href": "CL23_f4/review-01/",
+      "z_selection": {
+        "start": 39,
+        "end": 97,
+        "exclude": [],
+        "step": 1
+      },
+      "source_slice_count": 59,
+      "fps": 10.0,
+      "duration_seconds": 5.9,
+      "movie_count": 2,
+      "titles": [
+        "Reporter comparison",
+        "Antibody / MAP2 comparison"
+      ],
+      "poster": "CL23_f4/review-01/reporter.png",
+      "width": 1936,
+      "height": 1358
     }
   ]
 }
