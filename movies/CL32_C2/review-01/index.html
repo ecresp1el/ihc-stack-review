@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CL32_C2 · Formatting review</title><style>
+:root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#101418;color:#e6edf3}*{box-sizing:border-box}
+body{max-width:1440px;margin:auto;padding:clamp(16px,3vw,32px)}h1{font-size:clamp(25px,3vw,36px);line-height:1.2;margin:12px 0}
+h2{font-size:22px;line-height:1.25;margin:0 0 10px}p{margin:8px 0}a{color:#8dd7f6}a:focus-visible,summary:focus-visible{outline:2px solid #75dcce;outline-offset:4px}
+.back{display:inline-block;margin-bottom:18px}.eyebrow{color:#a8b7c3;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.muted{color:#a8b7c3}.intro{max-width:900px}.summary{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 28px}
+.summary span{background:#20313b;border:1px solid #3d5563;border-radius:7px;padding:7px 11px}
+.movie-card{background:#172027;border:1px solid #34444f;border-radius:10px;overflow:hidden;margin:24px 0 32px;min-width:0}
+.movie-heading{padding:18px 20px}.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}.movie-heading .muted{font-size:15px}
+video{width:100%;height:auto;display:block;background:#000;max-height:85vh;object-fit:contain}
+.links{display:flex;gap:12px 22px;flex-wrap:wrap;align-items:center;padding:16px 20px}.button{padding:7px 12px;background:#243947;border:1px solid #526576;border-radius:6px;text-decoration:none}
+details{padding:16px 20px;background:#172027;border:1px solid #34444f;border-radius:9px;margin:24px 0}summary{cursor:pointer;font-weight:600}
+.table-wrap{max-width:100%;overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid #34444f;padding:9px 12px;font-variant-numeric:tabular-nums}th:first-child{padding-left:0}tbody th{font-weight:500}td{white-space:nowrap}
+footer{font-size:14px;color:#a8b7c3;margin:28px 0 8px}@media(max-width:560px){.movie-heading,.links,details{padding:14px}h2{font-size:20px}.legend{display:block}.legend span{display:block}.summary{gap:8px}.summary span{font-size:14px}th,td{padding:8px;font-size:14px}}
+</style></head><body>
+<a class="back" href="https://ecresp1el.github.io/ihc-stack-review/">Back to stack reviewer</a>
+<header><div class="eyebrow">CL32_C2 · Formatting review</div><h1>Review the text and layout</h1>
+<p class="intro muted">Play each movie and use full screen to check channel titles, text size, spacing and panel arrangement. Both movies use the same saved contrast and source slice selection.</p></header>
+<div class="summary" aria-label="Movie settings"><span>Source Z 6–81</span><span>76 slices</span><span>10 fps</span><span>7.6 seconds</span></div>
+<main><section class="movie-card" aria-labelledby="reporter-title">
+  <div class="movie-heading"><h2 id="reporter-title">Reporter comparison</h2>
+  <p class="legend"><span style="color:#6ca5ff">Blue DAPI</span><span style="color:#70ef70">Green endogenous mNeonGreen</span><span style="color:#ff87ff">Magenta anti-mNeonGreen</span></p><p class="muted">Individual channels, endogenous reporter + antibody, and the three-channel merge.</p></div>
+  <video controls playsinline preload="metadata" poster="reporter.png" width="1936" height="1354" aria-label="CL32_C2 Reporter comparison">
+    <source src="reporter.mp4" type="video/mp4"><a href="reporter.mp4">Open the MP4 movie</a>
+  </video>
+  <div class="links"><a class="button" href="reporter.mp4" target="_blank" rel="noopener">Open movie</a>
+  <a href="reporter.mp4" download="CL32_C2_reporter.mp4">Download MP4</a>
+  <a href="reporter.png" target="_blank" rel="noopener">View full-size still</a></div>
+</section>
+<section class="movie-card" aria-labelledby="map2-title">
+  <div class="movie-heading"><h2 id="map2-title">Antibody / MAP2 comparison</h2>
+  <p class="legend"><span style="color:#6ca5ff">Blue DAPI</span><span style="color:#6aeeee">Cyan anti-mNeonGreen</span><span style="color:#ff8c8c">Red MAP2</span></p><p class="muted">Individual channels, antibody + MAP2, and the three-channel merge.</p></div>
+  <video controls playsinline preload="metadata" poster="map2.png" width="1936" height="1354" aria-label="CL32_C2 Antibody / MAP2 comparison">
+    <source src="map2.mp4" type="video/mp4"><a href="map2.mp4">Open the MP4 movie</a>
+  </video>
+  <div class="links"><a class="button" href="map2.mp4" target="_blank" rel="noopener">Open movie</a>
+  <a href="map2.mp4" download="CL32_C2_map2.mp4">Download MP4</a>
+  <a href="map2.png" target="_blank" rel="noopener">View full-size still</a></div>
+</section>
+<details><summary>Applied contrast and slice settings</summary>
+<p>Source Z 6–81, inclusive · step 1 · 76 slices retained.</p><p>Additional excluded slices: None.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Channel</th><th scope="col">Black</th><th scope="col">White</th><th scope="col">Gamma</th></tr></thead><tbody><tr><th scope="row">DAPI</th><td>110</td><td>116.7</td><td>1</td></tr><tr><th scope="row">Endogenous mNeonGreen</th><td>116.9</td><td>131.2</td><td>1</td></tr><tr><th scope="row">Anti-mNeonGreen</th><td>111</td><td>141.4</td><td>1</td></tr><tr><th scope="row">MAP2</th><td>110</td><td>245.9</td><td>1</td></tr></tbody></table></div>
+<a href="settings.json" download="CL32_C2_settings.json">Download applied settings JSON</a></details></main>
+<footer>The slice numbers refer to the original source stack. Each movie follows the retained slices in order.</footer>
+</body></html>
