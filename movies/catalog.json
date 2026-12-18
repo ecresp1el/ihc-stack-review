@@ -21,7 +21,8 @@
       ],
       "poster": "CL32_B2/review-03/reporter.png",
       "width": 1936,
-      "height": 1358
+      "height": 1358,
+      "download_zip": "https://github.com/ecresp1el/ihc-stack-review/releases/download/movies-20261217/CL32_B2_movies.zip"
     },
     {
       "sample_id": "CL32_C2",
@@ -42,7 +43,8 @@
       ],
       "poster": "CL32_C2/review-01/reporter.png",
       "width": 1936,
-      "height": 1354
+      "height": 1354,
+      "download_zip": "https://github.com/ecresp1el/ihc-stack-review/releases/download/movies-20261217/CL32_C2_movies.zip"
     },
     {
       "sample_id": "CL32_D2",
@@ -63,7 +65,8 @@
       ],
       "poster": "CL32_D2/review-01/reporter.png",
       "width": 1936,
-      "height": 1358
+      "height": 1358,
+      "download_zip": "https://github.com/ecresp1el/ihc-stack-review/releases/download/movies-20261217/CL32_D2_movies.zip"
     },
     {
       "sample_id": "CL23_d4",
@@ -84,7 +87,8 @@
       ],
       "poster": "CL23_d4/review-01/reporter.png",
       "width": 1936,
-      "height": 1358
+      "height": 1358,
+      "download_zip": "https://github.com/ecresp1el/ihc-stack-review/releases/download/movies-20261217/CL23_d4_movies.zip"
     },
     {
       "sample_id": "CL23_e4",
@@ -105,7 +109,8 @@
       ],
       "poster": "CL23_e4/review-01/reporter.png",
       "width": 1936,
-      "height": 1356
+      "height": 1356,
+      "download_zip": "https://github.com/ecresp1el/ihc-stack-review/releases/download/movies-20261217/CL23_e4_movies.zip"
     },
     {
       "sample_id": "CL23_f4",
@@ -126,7 +131,10 @@
       ],
       "poster": "CL23_f4/review-01/reporter.png",
       "width": 1936,
-      "height": 1358
+      "height": 1358,
+      "download_zip": "https://github.com/ecresp1el/ihc-stack-review/releases/download/movies-20261217/CL23_f4_movies.zip"
     }
-  ]
+  ],
+  "all_download_url": "https://github.com/ecresp1el/ihc-stack-review/releases/download/movies-20261217/IHC_edited_movies_20261217.zip",
+  "powerpoint_url": "https://github.com/ecresp1el/ihc-stack-review/releases/download/movies-20261217/IHC_movies_embedded_20261217.pptx"
 }
